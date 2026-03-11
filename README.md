@@ -1,5 +1,4 @@
-# Enhanced Vite React TypeScript Template
-
+# --legacy@peer Website
 This template includes built-in detection for missing CSS variables between your Tailwind config and CSS files.
 
 ## Features
